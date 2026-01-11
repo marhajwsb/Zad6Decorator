@@ -1,0 +1,15 @@
+/Users/majahajda/repos/Zad6Decorator/Zad6Decorator/bin/Debug/net9.0/Zad6Decorator
+/Users/majahajda/repos/Zad6Decorator/Zad6Decorator/bin/Debug/net9.0/Zad6Decorator.deps.json
+/Users/majahajda/repos/Zad6Decorator/Zad6Decorator/bin/Debug/net9.0/Zad6Decorator.runtimeconfig.json
+/Users/majahajda/repos/Zad6Decorator/Zad6Decorator/bin/Debug/net9.0/Zad6Decorator.dll
+/Users/majahajda/repos/Zad6Decorator/Zad6Decorator/bin/Debug/net9.0/Zad6Decorator.pdb
+/Users/majahajda/repos/Zad6Decorator/Zad6Decorator/obj/Debug/net9.0/Zad6Decorator.GeneratedMSBuildEditorConfig.editorconfig
+/Users/majahajda/repos/Zad6Decorator/Zad6Decorator/obj/Debug/net9.0/Zad6Decorator.AssemblyInfoInputs.cache
+/Users/majahajda/repos/Zad6Decorator/Zad6Decorator/obj/Debug/net9.0/Zad6Decorator.AssemblyInfo.cs
+/Users/majahajda/repos/Zad6Decorator/Zad6Decorator/obj/Debug/net9.0/Zad6Decorator.csproj.CoreCompileInputs.cache
+/Users/majahajda/repos/Zad6Decorator/Zad6Decorator/obj/Debug/net9.0/Zad6Decorator.sourcelink.json
+/Users/majahajda/repos/Zad6Decorator/Zad6Decorator/obj/Debug/net9.0/Zad6Decorator.dll
+/Users/majahajda/repos/Zad6Decorator/Zad6Decorator/obj/Debug/net9.0/refint/Zad6Decorator.dll
+/Users/majahajda/repos/Zad6Decorator/Zad6Decorator/obj/Debug/net9.0/Zad6Decorator.pdb
+/Users/majahajda/repos/Zad6Decorator/Zad6Decorator/obj/Debug/net9.0/Zad6Decorator.genruntimeconfig.cache
+/Users/majahajda/repos/Zad6Decorator/Zad6Decorator/obj/Debug/net9.0/ref/Zad6Decorator.dll
